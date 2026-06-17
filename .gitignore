@@ -7,3 +7,9 @@ node_modules/
 .data/
 tsconfig.tsbuildinfo
 .DS_Store
+
+# Local source artifacts not used by the Next app deploy
+.vercel/
+City of Starkville _ Unified Development Code.html
+City of Starkville _ Unified Development Code_files/
+Starkville Code Brain PRD.docx
