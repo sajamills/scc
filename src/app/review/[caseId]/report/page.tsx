@@ -1,0 +1,1 @@
+import { AppShell } from "@/components/AppShell"; import { FindingList } from "@/components/FindingList"; import { SourcePanel } from "@/components/SourcePanel"; export default function ReportPage(){return <AppShell><div className="grid two"><FindingList/><SourcePanel/></div></AppShell>}

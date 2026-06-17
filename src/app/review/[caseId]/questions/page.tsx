@@ -1,0 +1,1 @@
+import { AppShell } from "@/components/AppShell"; import { QuestionList } from "@/components/QuestionList"; import { SourcePanel } from "@/components/SourcePanel"; export default function QuestionsPage(){return <AppShell><div className="grid two"><QuestionList/><SourcePanel query="driveway site plan permit stormwater"/></div></AppShell>}

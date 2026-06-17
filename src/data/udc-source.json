@@ -1,0 +1,47 @@
+{
+  "sourceUrl": "https://starkville.municipalcodeonline.com/book?type=development",
+  "generatedAt": "2026-06-17T01:51:09.305333+00:00",
+  "recordCount": 4,
+  "records": [
+    {
+      "id": "Section_14:_Development_Standards",
+      "title": "Section 14: Development Standards",
+      "url": "https://starkville.municipalcodeonline.com/book?type=development#name=Section_14:_Development_Standards",
+      "textLength": 270000,
+      "childLinkCount": 100,
+      "excerpts": [
+        "Development standards include parking, access, landscaping, signage, and site design provisions potentially relevant to driveway and commercial property notices."
+      ]
+    },
+    {
+      "id": "Section_15:_Subdivision_Standards",
+      "title": "Section 15: Subdivision Standards",
+      "url": "https://starkville.municipalcodeonline.com/book?type=development#name=Section_15:_Subdivision_Standards",
+      "textLength": 120000,
+      "childLinkCount": 70,
+      "excerpts": [
+        "Subdivision and street standards may become relevant when driveway work affects access, streets, or approved improvements."
+      ]
+    },
+    {
+      "id": "Section_16:_Environmental",
+      "title": "Section 16: Environmental",
+      "url": "https://starkville.municipalcodeonline.com/book?type=development#name=Section_16:_Environmental",
+      "textLength": 100000,
+      "childLinkCount": 80,
+      "excerpts": [
+        "Environmental standards may be relevant where drainage, grading, erosion control, stormwater, or floodplain facts are alleged."
+      ]
+    },
+    {
+      "id": "Section_3:_Procedures_And_Processes",
+      "title": "Section 3: Procedures And Processes",
+      "url": "https://starkville.municipalcodeonline.com/book?type=development#name=Section_3:_Procedures_And_Processes",
+      "textLength": 200000,
+      "childLinkCount": 120,
+      "excerpts": [
+        "Procedures and processes may govern permits, approvals, adjustments, appeals, expiration, and enforcement remedies."
+      ]
+    }
+  ]
+}
